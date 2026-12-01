@@ -9,7 +9,7 @@ The data is released under [CC BY-NC 4.0](../LICENSE-DATA) (non-commercial use, 
 | `benchmark_warped_clips/` ([Hugging Face](https://huggingface.co/datasets/Tinglok/FlatSounds)) | 542 FlatSounds-Physics videos: the paper split uses 446, the verified split 462 (96 of them new). In a video pair, the counterfactual video is time-warped so that its hits occur at the same times as in the factual video |
 | `benchmark_clips_full/` ([Hugging Face](https://huggingface.co/datasets/Tinglok/FlatSounds)) | 185 FlatSounds-Single videos: the original recordings |
 | [`benchmark/physics_verified.json`](../benchmark/physics_verified.json) | FlatSounds-Physics, verified split (default): 302 test cases, 724 tests |
-| [`benchmark/physics_paper.json`](../benchmark/physics_paper.json) | FlatSounds-Physics, paper split (as published, with caption spelling fixed): 268 test cases, 620 tests |
+| [`benchmark/physics_paper.json`](../benchmark/physics_paper.json) | FlatSounds-Physics, paper split (labels as published, with caption spelling fixed): 268 test cases, 620 tests |
 | [`benchmark/single.json`](../benchmark/single.json) | FlatSounds-Single clips: video, caption, duration and hit times |
 | `mmaudio_phys_captions/` ([Hugging Face](https://huggingface.co/datasets/Tinglok/FlatSounds)) | [MMAudio-Phys captions](#mmaudio-phys-captions): 254,994 clips of VGGSound, AudioCaps, The Greatest Hits and The Sound of Water. Not needed for evaluation |
 
@@ -28,8 +28,8 @@ A **pair** test case consists of a factual and a counterfactual video that diffe
   "category": "fullness",
   "evaluation_method": "pair_comparison",
   "change": { "from": "full", "to": "empty" },
-  "factual": { "video": "fullness_1h_01_f0007cf0008_factual.mp4", "caption": "A metal spoon taps a glass full of coffee from the side" },
-  "counterfactual": { "video": "fullness_1h_01_f0007cf0008_counterfactual.mp4", "caption": "A metal spoon taps an empty glass from the side" },
+  "factual": { "video": "fullness_1h_01_f0007cf0008_factual.mp4", "source_clip": "clip_002.mp4", "caption": "A metal spoon taps a glass full of coffee from the side" },
+  "counterfactual": { "video": "fullness_1h_01_f0007cf0008_counterfactual.mp4", "source_clip": null, "caption": "A metal spoon taps an empty glass from the side" },
   "duration": 6.098,
   "hit_times": [3.099864],
   "expected_metrics": { "decay_rate": "decrease", "fundamental_frequency": "increase", "spectral_centroid": "increase" }
@@ -40,6 +40,7 @@ A **pair** test case consists of a factual and a counterfactual video that diffe
 - **Categories:** the `category` of a pair test case is the changed factor: `striker`, `material`, `fullness`, `surface`, `surface_texture`, `surface_damping`, `scraper_type`, `interaction_type`, `configuration` or `acoustic_environment`. Pair test cases of `consistency` compare two recordings of the same setup.
 - **Single-video test cases** have `"evaluation_method": "single_video"`, no `counterfactual` and a `pattern` instead of `change`: `consistent` (category `consistency`: repeated strikes whose per-hit values should stay the same) or `ascending` / `descending` (category `direction`: a note sequence whose pitch rises or falls).
 - **F0:** in the verified split, the 29 piano and guitar note sequences carry `"f0": "pitch"` and measure the pitch of each played note; every other test case measures the lowest resonance excited by the hit.
+- **Source recordings:** `source_clip` is the recording in `benchmark_clips_full/` that the video was cut from (a few videos also include footage from just before or after it), or `null` if that recording is not released. The evaluation does not use it.
 - **Paper split:** `physics_paper.json` keeps its published format (`variable` and a `change` string) and is converted to this schema on load. It has no `f0` field, so its piano and guitar note sequences are measured with the lowest resonance, not the played pitch.
 
 ## FlatSounds-Single Clips

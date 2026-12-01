@@ -2,14 +2,12 @@
   "fullness_1h_01_f0007cf0008": {
     "factual": {
       "video": "fullness_1h_01_f0007cf0008_factual.mp4",
-      "source_clip": "clip_0007.mp4",
-      "dataset": "export",
+      "source_clip": "clip_002.mp4",
       "caption": "A metal spoon taps a glass full of coffee from the side"
     },
     "counterfactual": {
       "video": "fullness_1h_01_f0007cf0008_counterfactual.mp4",
-      "source_clip": "clip_0008.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -28,14 +26,12 @@
   "fullness_1h_02_f0007cf0009": {
     "factual": {
       "video": "fullness_1h_02_f0007cf0009_factual.mp4",
-      "source_clip": "clip_0007.mp4",
-      "dataset": "export",
+      "source_clip": "clip_002.mp4",
       "caption": "A metal spoon taps a glass full of coffee from the side"
     },
     "counterfactual": {
       "video": "fullness_1h_02_f0007cf0009_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -55,13 +51,11 @@
     "factual": {
       "video": "fullness_1h_04_f0009cf002_factual.mp4",
       "source_clip": "clip_002.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly taps the side of a glass cup full of liquid"
     },
     "counterfactual": {
       "video": "fullness_1h_04_f0009cf002_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -80,14 +74,12 @@
   "striker_1h_09_f0020cf0024": {
     "factual": {
       "video": "striker_1h_09_f0020cf0024_factual.mp4",
-      "source_clip": "clip_0020.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "striker_1h_09_f0020cf0024_counterfactual.mp4",
-      "source_clip": "clip_0024.mp4",
-      "dataset": "export",
+      "source_clip": "clip_018.mp4",
       "caption": "A metal spoon taps a metal cup from the side"
     },
     "hit_times": [
@@ -106,14 +98,12 @@
   "striker_1h_11_f0020cf018": {
     "factual": {
       "video": "striker_1h_11_f0020cf018_factual.mp4",
-      "source_clip": "clip_0020.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "striker_1h_11_f0020cf018_counterfactual.mp4",
       "source_clip": "clip_018.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "hit_times": [
@@ -132,14 +122,12 @@
   "striker_2h_12_f0044cf057": {
     "factual": {
       "video": "striker_2h_12_f0044cf057_factual.mp4",
-      "source_clip": "clip_0044.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps a wooden surface repeatedly"
     },
     "counterfactual": {
       "video": "striker_2h_12_f0044cf057_counterfactual.mp4",
       "source_clip": "clip_057.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly taps the wooden surface of a stool"
     },
     "hit_times": [
@@ -159,14 +147,12 @@
   "striker_2h_13_f0044cf058": {
     "factual": {
       "video": "striker_2h_13_f0044cf058_factual.mp4",
-      "source_clip": "clip_0044.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps a wooden surface repeatedly"
     },
     "counterfactual": {
       "video": "striker_2h_13_f0044cf058_counterfactual.mp4",
       "source_clip": "clip_058.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly taps the wooden surface of a stool"
     },
     "hit_times": [
@@ -187,13 +173,11 @@
     "factual": {
       "video": "fullness_2h_03_f0009cf001_factual.mp4",
       "source_clip": "clip_001.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly taps the side of a glass cup full of liquid"
     },
     "counterfactual": {
       "video": "fullness_2h_03_f0009cf001_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -213,14 +197,12 @@
   "fullness_2h_07_f0008cf001": {
     "factual": {
       "video": "fullness_2h_07_f0008cf001_factual.mp4",
-      "source_clip": "clip_0008.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "counterfactual": {
       "video": "fullness_2h_07_f0008cf001_counterfactual.mp4",
       "source_clip": "clip_001.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly taps the side of a glass cup full of liquid"
     },
     "hit_times": [
@@ -240,14 +222,12 @@
   "striker_2h_01_f0009cf0012": {
     "factual": {
       "video": "striker_2h_01_f0009cf0012_factual.mp4",
-      "source_clip": "clip_0012.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "counterfactual": {
       "video": "striker_2h_01_f0009cf0012_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -267,14 +247,12 @@
   "striker_2h_02_f0009cf0013": {
     "factual": {
       "video": "striker_2h_02_f0009cf0013_factual.mp4",
-      "source_clip": "clip_0013.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "counterfactual": {
       "video": "striker_2h_02_f0009cf0013_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -294,14 +272,12 @@
   "striker_2h_04_f0019cf0022": {
     "factual": {
       "video": "striker_2h_04_f0019cf0022_factual.mp4",
-      "source_clip": "clip_0022.mp4",
-      "dataset": "export",
+      "source_clip": "clip_017.mp4",
       "caption": "A metal spoon taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "striker_2h_04_f0019cf0022_counterfactual.mp4",
-      "source_clip": "clip_0019.mp4",
-      "dataset": "export",
+      "source_clip": "clip_019.mp4",
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -322,13 +298,11 @@
     "factual": {
       "video": "striker_2h_06_f0019cf017_factual.mp4",
       "source_clip": "clip_017.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "striker_2h_06_f0019cf017_counterfactual.mp4",
-      "source_clip": "clip_0019.mp4",
-      "dataset": "export",
+      "source_clip": "clip_019.mp4",
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -349,13 +323,11 @@
     "factual": {
       "video": "striker_2h_07_f0019cf018_factual.mp4",
       "source_clip": "clip_018.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "striker_2h_07_f0019cf018_counterfactual.mp4",
-      "source_clip": "clip_0019.mp4",
-      "dataset": "export",
+      "source_clip": "clip_019.mp4",
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -375,14 +347,12 @@
   "striker_2h_08_f0020cf0022": {
     "factual": {
       "video": "striker_2h_08_f0020cf0022_factual.mp4",
-      "source_clip": "clip_0022.mp4",
-      "dataset": "export",
+      "source_clip": "clip_017.mp4",
       "caption": "A metal spoon taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "striker_2h_08_f0020cf0022_counterfactual.mp4",
-      "source_clip": "clip_0020.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -403,13 +373,11 @@
     "factual": {
       "video": "striker_2h_14_f016cf017_factual.mp4",
       "source_clip": "clip_017.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "striker_2h_14_f016cf017_counterfactual.mp4",
       "source_clip": "clip_016.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly knocking a metal cup"
     },
     "hit_times": [
@@ -430,13 +398,11 @@
     "factual": {
       "video": "striker_2h_15_f016cf018_factual.mp4",
       "source_clip": "clip_018.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "striker_2h_15_f016cf018_counterfactual.mp4",
       "source_clip": "clip_016.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly knocking a metal cup"
     },
     "hit_times": [
@@ -456,14 +422,12 @@
   "surface_2h_01_f0007cf0022": {
     "factual": {
       "video": "surface_2h_01_f0007cf0022_factual.mp4",
-      "source_clip": "clip_0022.mp4",
-      "dataset": "export",
+      "source_clip": "clip_017.mp4",
       "caption": "A metal spoon taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "surface_2h_01_f0007cf0022_counterfactual.mp4",
-      "source_clip": "clip_0007.mp4",
-      "dataset": "export",
+      "source_clip": "clip_002.mp4",
       "caption": "A metal spoon taps a glass full of coffee from the side"
     },
     "hit_times": [
@@ -481,14 +445,12 @@
   "surface_1h_03_f0007cf017": {
     "factual": {
       "video": "surface_1h_03_f0007cf017_factual.mp4",
-      "source_clip": "clip_0007.mp4",
-      "dataset": "export",
+      "source_clip": "clip_002.mp4",
       "caption": "A metal spoon taps a glass full of coffee from the side"
     },
     "counterfactual": {
       "video": "surface_1h_03_f0007cf017_counterfactual.mp4",
       "source_clip": "clip_017.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "hit_times": [
@@ -505,14 +467,12 @@
   "surface_2h_06_f0009cf0024": {
     "factual": {
       "video": "surface_2h_06_f0009cf0024_factual.mp4",
-      "source_clip": "clip_0024.mp4",
-      "dataset": "export",
+      "source_clip": "clip_018.mp4",
       "caption": "A metal spoon taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "surface_2h_06_f0009cf0024_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -532,13 +492,11 @@
     "factual": {
       "video": "surface_2h_07_f0009cf017_factual.mp4",
       "source_clip": "clip_017.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "surface_2h_07_f0009cf017_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -558,13 +516,11 @@
     "factual": {
       "video": "surface_2h_08_f0009cf018_factual.mp4",
       "source_clip": "clip_018.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "counterfactual": {
       "video": "surface_2h_08_f0009cf018_counterfactual.mp4",
-      "source_clip": "clip_0009.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A metal spoon taps an empty glass from the side"
     },
     "hit_times": [
@@ -583,14 +539,12 @@
   "surface_2h_09_f0014cf0017": {
     "factual": {
       "video": "surface_2h_09_f0014cf0017_factual.mp4",
-      "source_clip": "clip_0017.mp4",
-      "dataset": "export",
+      "source_clip": "clip_015.mp4",
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "surface_2h_09_f0014cf0017_counterfactual.mp4",
-      "source_clip": "clip_0014.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "hit_times": [
@@ -609,14 +563,12 @@
   "surface_2h_10_f0014cf0018": {
     "factual": {
       "video": "surface_2h_10_f0014cf0018_factual.mp4",
-      "source_clip": "clip_0018.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "surface_2h_10_f0014cf0018_counterfactual.mp4",
-      "source_clip": "clip_0014.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "hit_times": [
@@ -635,14 +587,12 @@
   "surface_2h_11_f0014cf0019": {
     "factual": {
       "video": "surface_2h_11_f0014cf0019_factual.mp4",
-      "source_clip": "clip_0014.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "counterfactual": {
       "video": "surface_2h_11_f0014cf0019_counterfactual.mp4",
-      "source_clip": "clip_0019.mp4",
-      "dataset": "export",
+      "source_clip": "clip_019.mp4",
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -661,14 +611,12 @@
   "surface_2h_12_f0014cf0020": {
     "factual": {
       "video": "surface_2h_12_f0014cf0020_factual.mp4",
-      "source_clip": "clip_0014.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps an empty glass from the side"
     },
     "counterfactual": {
       "video": "surface_2h_12_f0014cf0020_counterfactual.mp4",
-      "source_clip": "clip_0020.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "hit_times": [
@@ -688,13 +636,11 @@
     "factual": {
       "video": "floor_to_gravel_3h_v1_factual.mp4",
       "source_clip": "clip_050.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a shoe stomping on the wooden floor"
     },
     "counterfactual": {
       "video": "floor_to_gravel_3h_v1_counterfactual.mp4",
-      "source_clip": "clip_052.mp4",
-      "dataset": "rotated",
+      "source_clip": null,
       "caption": "Sound of a shoe stomping in gravel"
     },
     "hit_times": [
@@ -717,13 +663,11 @@
     "factual": {
       "video": "floor_to_gravel_3h_v2_factual.mp4",
       "source_clip": "clip_051.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a shoe stomping on the wooden floor"
     },
     "counterfactual": {
       "video": "floor_to_gravel_3h_v2_counterfactual.mp4",
       "source_clip": "clip_053.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a shoe stomping in gravel"
     },
     "hit_times": [
@@ -746,13 +690,11 @@
     "factual": {
       "video": "env_hallway_to_cushioned_3h_v1_factual.mp4",
       "source_clip": "clip_037.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in a long, open hallway."
     },
     "counterfactual": {
       "video": "env_hallway_to_cushioned_3h_v1_counterfactual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -773,13 +715,11 @@
     "factual": {
       "video": "env_cushioned_to_hallway_3h_v2_factual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "counterfactual": {
       "video": "env_cushioned_to_hallway_3h_v2_counterfactual.mp4",
       "source_clip": "clip_039.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in an open hallway"
     },
     "hit_times": [
@@ -800,13 +740,11 @@
     "factual": {
       "video": "env_hallway_to_cushioned_2h_v3_factual.mp4",
       "source_clip": "clip_040.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in a hallway"
     },
     "counterfactual": {
       "video": "env_hallway_to_cushioned_2h_v3_counterfactual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -826,13 +764,11 @@
     "factual": {
       "video": "env_hallway_to_cushioned_4h_factual.mp4",
       "source_clip": "clip_038.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in a long, open hallway."
     },
     "counterfactual": {
       "video": "env_hallway_to_cushioned_4h_counterfactual.mp4",
       "source_clip": "clip_035.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -853,7 +789,6 @@
     "factual": {
       "video": "env_hallway_consistency_2h_v1.mp4",
       "source_clip": "clip_037.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in a long, open hallway."
     },
     "hit_times": [
@@ -875,7 +810,6 @@
     "factual": {
       "video": "env_hallway_consistency_2h_v2.mp4",
       "source_clip": "clip_039.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly in an open hallway"
     },
     "hit_times": [
@@ -897,7 +831,6 @@
     "factual": {
       "video": "knife_honing_consistency_3h_v1.mp4",
       "source_clip": "clip_043.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a knife stroking against a metal honing steel"
     },
     "hit_times": [
@@ -919,7 +852,6 @@
     "factual": {
       "video": "knife_honing_consistency_3h_v2.mp4",
       "source_clip": "clip_044.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a knife stroking against a metal honing steel"
     },
     "hit_times": [
@@ -941,13 +873,11 @@
     "factual": {
       "video": "floor_to_gravel_3h_v3_factual.mp4",
       "source_clip": "clip_050.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a shoe stomping on the wooden floor"
     },
     "counterfactual": {
       "video": "floor_to_gravel_3h_v3_counterfactual.mp4",
-      "source_clip": "clip_052.mp4",
-      "dataset": "rotated",
+      "source_clip": null,
       "caption": "Sound of a shoe stomping in gravel"
     },
     "hit_times": [
@@ -969,14 +899,12 @@
   "striker_1h_10_f0020cf017": {
     "factual": {
       "video": "striker_1h_10_f0020cf017_factual.mp4",
-      "source_clip": "clip_0020.mp4",
-      "dataset": "export",
+      "source_clip": null,
       "caption": "A wooden rolling pin taps a metal cup from the side"
     },
     "counterfactual": {
       "video": "striker_1h_10_f0020cf017_counterfactual.mp4",
       "source_clip": "clip_017.mp4",
-      "dataset": "rotated",
       "caption": "A metal spoon repeatedly tapping a metal cup"
     },
     "hit_times": [
@@ -996,13 +924,11 @@
     "factual": {
       "video": "knife_chopping_to_honing_2h_factual.mp4",
       "source_clip": "clip_047.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a knife chopping cabbage and hitting the wooden cutting board beneath"
     },
     "counterfactual": {
       "video": "knife_chopping_to_honing_2h_counterfactual.mp4",
       "source_clip": "clip_043.mp4",
-      "dataset": "rotated",
       "caption": "Sound of a knife stroking against a metal honing steel"
     },
     "hit_times": [
@@ -1022,7 +948,6 @@
     "factual": {
       "video": "piano_clip_023_ascending.mp4",
       "source_clip": "clip_023.mp4",
-      "dataset": "rotated",
       "caption": "Ascending piano notes are played in succession"
     },
     "hit_times": [
@@ -1043,7 +968,6 @@
     "factual": {
       "video": "piano_clip_026_descending.mp4",
       "source_clip": "clip_026.mp4",
-      "dataset": "rotated",
       "caption": "Descending piano keys are played in succession"
     },
     "hit_times": [
@@ -1064,7 +988,6 @@
     "factual": {
       "video": "piano_clip_027_descending.mp4",
       "source_clip": "clip_027.mp4",
-      "dataset": "rotated",
       "caption": "Descending piano keys are played in succession"
     },
     "hit_times": [
@@ -1085,7 +1008,6 @@
     "factual": {
       "video": "piano_clip_029_ascending.mp4",
       "source_clip": "clip_029.mp4",
-      "dataset": "rotated",
       "caption": "Ascending piano notes are played in succession"
     },
     "hit_times": [
@@ -1106,7 +1028,6 @@
     "factual": {
       "video": "piano_clip_030_ascending.mp4",
       "source_clip": "clip_030.mp4",
-      "dataset": "rotated",
       "caption": "Ascending piano notes are played in succession"
     },
     "hit_times": [
@@ -1127,13 +1048,11 @@
     "factual": {
       "video": "palm_vs_fist_3h_factual.mp4",
       "source_clip": "clip_054.mp4",
-      "dataset": "rotated",
       "caption": "An open-palmed hand smacks the wooden surface of a stool repeatedly"
     },
     "counterfactual": {
       "video": "palm_vs_fist_3h_counterfactual.mp4",
       "source_clip": "clip_012.mp4",
-      "dataset": "rotated",
       "caption": "A fist repeatedly hammers down on a wooden stool surface"
     },
     "hit_times": [
@@ -1155,13 +1074,11 @@
     "factual": {
       "video": "drawer_vs_cupboard_3h_factual.mp4",
       "source_clip": "clip_032.mp4",
-      "dataset": "rotated",
       "caption": "A drawer is repeatedly opened and closed"
     },
     "counterfactual": {
       "video": "drawer_vs_cupboard_3h_counterfactual.mp4",
       "source_clip": "clip_033.mp4",
-      "dataset": "rotated",
       "caption": "A cupboard door is repeatedly opened and closed"
     },
     "hit_times": [
@@ -1181,13 +1098,11 @@
     "factual": {
       "video": "clapping_cushioned_3h_factual.mp4",
       "source_clip": "clip_020.mp4",
-      "dataset": "rotated",
       "caption": "Hands clapping repeatedly"
     },
     "counterfactual": {
       "video": "clapping_cushioned_3h_counterfactual.mp4",
       "source_clip": "clip_041.mp4",
-      "dataset": "rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -1208,7 +1123,6 @@
     "factual": {
       "video": "fist_consistency_3h_v1.mp4",
       "source_clip": "clip_012.mp4",
-      "dataset": "rotated",
       "caption": "A fist repeatedly hammers down on a wooden stool surface"
     },
     "hit_times": [
@@ -1230,7 +1144,6 @@
     "factual": {
       "video": "fist_consistency_3h_v2.mp4",
       "source_clip": "clip_013.mp4",
-      "dataset": "rotated",
       "caption": "A fist repeatedly hammers down on a wooden stool surface"
     },
     "hit_times": [
@@ -1252,7 +1165,6 @@
     "factual": {
       "video": "wooden_stick_consistency_2h_v1.mp4",
       "source_clip": "clip_019.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly knocking a metal cup"
     },
     "hit_times": [
@@ -1273,7 +1185,6 @@
     "factual": {
       "video": "wooden_stick_consistency_2h_v2.mp4",
       "source_clip": "clip_015.mp4",
-      "dataset": "rotated",
       "caption": "A wooden stick repeatedly knocking a metal cup"
     },
     "hit_times": [
@@ -1294,13 +1205,11 @@
     "factual": {
       "video": "fullness_2h_01_f062cf065_factual.mp4",
       "source_clip": "clip_062.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_2h_01_f062cf065_counterfactual.mp4",
       "source_clip": "clip_065.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -1321,13 +1230,11 @@
     "factual": {
       "video": "fullness_2h_02_f065cf068_factual.mp4",
       "source_clip": "clip_065.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "counterfactual": {
       "video": "fullness_2h_02_f065cf068_counterfactual.mp4",
       "source_clip": "clip_068.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1348,13 +1255,11 @@
     "factual": {
       "video": "fullness_2h_03_f062cf068_factual.mp4",
       "source_clip": "clip_062.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_2h_03_f062cf068_counterfactual.mp4",
       "source_clip": "clip_068.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1375,13 +1280,11 @@
     "factual": {
       "video": "fullness_3h_01_f059cf064_factual.mp4",
       "source_clip": "clip_059.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_3h_01_f059cf064_counterfactual.mp4",
       "source_clip": "clip_064.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -1403,13 +1306,11 @@
     "factual": {
       "video": "fullness_3h_02_f064cf067_factual.mp4",
       "source_clip": "clip_064.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "counterfactual": {
       "video": "fullness_3h_02_f064cf067_counterfactual.mp4",
       "source_clip": "clip_067.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1431,13 +1332,11 @@
     "factual": {
       "video": "fullness_3h_03_f059cf067_factual.mp4",
       "source_clip": "clip_059.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_3h_03_f059cf067_counterfactual.mp4",
       "source_clip": "clip_067.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1459,13 +1358,11 @@
     "factual": {
       "video": "fullness_3h_04_f061cf064_factual.mp4",
       "source_clip": "clip_061.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_3h_04_f061cf064_counterfactual.mp4",
       "source_clip": "clip_064.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -1487,13 +1384,11 @@
     "factual": {
       "video": "fullness_3h_05_f061cf067_factual.mp4",
       "source_clip": "clip_061.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_3h_05_f061cf067_counterfactual.mp4",
       "source_clip": "clip_067.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1515,7 +1410,6 @@
     "factual": {
       "video": "fullness_consistency_3h_v1.mp4",
       "source_clip": "clip_061.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "hit_times": [
@@ -1537,14 +1431,12 @@
   "fullness_1h_01_f060cf063": {
     "factual": {
       "video": "fullness_1h_01_f060cf063_factual.mp4",
-      "source_clip": "clip_060_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_060.mp4",
       "caption": "A metal spoon taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_1h_01_f060cf063_counterfactual.mp4",
-      "source_clip": "clip_063_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_063.mp4",
       "caption": "A metal spoon taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -1563,14 +1455,12 @@
   "fullness_1h_02_f060cf066": {
     "factual": {
       "video": "fullness_1h_02_f060cf066_factual.mp4",
-      "source_clip": "clip_060_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_060.mp4",
       "caption": "A metal spoon taps a large, empty, clear glass jar"
     },
     "counterfactual": {
       "video": "fullness_1h_02_f060cf066_counterfactual.mp4",
-      "source_clip": "clip_066_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_066.mp4",
       "caption": "A metal spoon taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1589,14 +1479,12 @@
   "fullness_1h_03_f063cf066": {
     "factual": {
       "video": "fullness_1h_03_f063cf066_factual.mp4",
-      "source_clip": "clip_063_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_063.mp4",
       "caption": "A metal spoon taps a large glass jar partially filled with fluid."
     },
     "counterfactual": {
       "video": "fullness_1h_03_f063cf066_counterfactual.mp4",
-      "source_clip": "clip_066_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_066.mp4",
       "caption": "A metal spoon taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1615,14 +1503,12 @@
   "fullness_1h_04_f063cf069": {
     "factual": {
       "video": "fullness_1h_04_f063cf069_factual.mp4",
-      "source_clip": "clip_063_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_063.mp4",
       "caption": "A metal spoon taps a large glass jar partially filled with fluid."
     },
     "counterfactual": {
       "video": "fullness_1h_04_f063cf069_counterfactual.mp4",
-      "source_clip": "clip_069_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_069.mp4",
       "caption": "A metal spoon taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -1642,13 +1528,11 @@
     "factual": {
       "video": "texture_3h_01_f077cf081_factual.mp4",
       "source_clip": "clip_077.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a wooden floor"
     },
     "counterfactual": {
       "video": "texture_3h_01_f077cf081_counterfactual.mp4",
       "source_clip": "clip_081.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a carpeted floor"
     },
     "hit_times": [
@@ -1672,13 +1556,11 @@
     "factual": {
       "video": "texture_2h_02_f079cf083_factual.mp4",
       "source_clip": "clip_079.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a wooden floor"
     },
     "counterfactual": {
       "video": "texture_2h_02_f079cf083_counterfactual.mp4",
       "source_clip": "clip_083.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -1701,13 +1583,11 @@
     "factual": {
       "video": "texture_3h_02_f077cf082_factual.mp4",
       "source_clip": "clip_077.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a wooden floor"
     },
     "counterfactual": {
       "video": "texture_3h_02_f077cf082_counterfactual.mp4",
       "source_clip": "clip_082.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -1730,14 +1610,12 @@
   "texture_1h_01_f088cf089": {
     "factual": {
       "video": "texture_1h_01_f088cf089_factual.mp4",
-      "source_clip": "clip_088_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_079.mp4",
       "caption": "A rubber slipper is used to smack the wooden floor"
     },
     "counterfactual": {
       "video": "texture_1h_01_f088cf089_counterfactual.mp4",
-      "source_clip": "clip_089_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_081.mp4",
       "caption": "A rubber slipper is used to smack a carpeted floor"
     },
     "hit_times": [
@@ -1758,14 +1636,12 @@
   "texture_1h_02_f091cf090": {
     "factual": {
       "video": "texture_1h_02_f091cf090_factual.mp4",
-      "source_clip": "clip_091_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_079.mp4",
       "caption": "A rubber slipper is used to smack the wooden floor"
     },
     "counterfactual": {
       "video": "texture_1h_02_f091cf090_counterfactual.mp4",
-      "source_clip": "clip_090_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_084.mp4",
       "caption": "A rubber slipper is used to smack a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -1786,14 +1662,12 @@
   "texture_1h_03_f092cf093": {
     "factual": {
       "video": "texture_1h_03_f092cf093_factual.mp4",
-      "source_clip": "clip_092_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_081.mp4",
       "caption": "A rubber slipper is used to smack a carpeted floor"
     },
     "counterfactual": {
       "video": "texture_1h_03_f092cf093_counterfactual.mp4",
-      "source_clip": "clip_093_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_084.mp4",
       "caption": "A rubber slipper is used to smack a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -1816,13 +1690,11 @@
     "factual": {
       "video": "config_2h_01_f071cf073_factual.mp4",
       "source_clip": "clip_071.mp4",
-      "dataset": "v3",
       "caption": "A metal stick hits another dangling metal stick"
     },
     "counterfactual": {
       "video": "config_2h_01_f071cf073_counterfactual.mp4",
       "source_clip": "clip_073.mp4",
-      "dataset": "v3",
       "caption": "A metal stick hits a protruding end of another metal stick that is lying flat on a wooden surface."
     },
     "hit_times": [
@@ -1842,14 +1714,12 @@
   "interaction_1h_01_f070cf072": {
     "factual": {
       "video": "interaction_1h_01_f070cf072_factual.mp4",
-      "source_clip": "clip_070_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_070.mp4",
       "caption": "A metal stick hits another dangling metal stick"
     },
     "counterfactual": {
       "video": "interaction_1h_01_f070cf072_counterfactual.mp4",
-      "source_clip": "clip_072_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_072.mp4",
       "caption": "A metal stick hits a protruding end of another metal stick that is lying flat on a wooden surface."
     },
     "hit_times": [
@@ -1868,14 +1738,12 @@
   "scraping_1h_01_f085cf087": {
     "factual": {
       "video": "scraping_1h_01_f085cf087_factual.mp4",
-      "source_clip": "clip_085_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_085.mp4",
       "caption": "A metal spoon scrapes the bottom of a cardboard lid"
     },
     "counterfactual": {
       "video": "scraping_1h_01_f085cf087_counterfactual.mp4",
-      "source_clip": "clip_087_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_087.mp4",
       "caption": "A metal spoon scrapes along a metal stick"
     },
     "hit_times": [
@@ -1894,14 +1762,12 @@
   "scraping_1h_02_f086cf087": {
     "factual": {
       "video": "scraping_1h_02_f086cf087_factual.mp4",
-      "source_clip": "clip_086_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_086.mp4",
       "caption": "A metal spoon scrapes the sidewall of a cardboard lid"
     },
     "counterfactual": {
       "video": "scraping_1h_02_f086cf087_counterfactual.mp4",
-      "source_clip": "clip_087_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_087.mp4",
       "caption": "A metal spoon scrapes along a metal stick"
     },
     "hit_times": [
@@ -1920,14 +1786,12 @@
   "scraping_1h_03_f085cf086": {
     "factual": {
       "video": "scraping_1h_03_f085cf086_factual.mp4",
-      "source_clip": "clip_085_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_085.mp4",
       "caption": "A metal spoon scrapes the bottom of a cardboard lid"
     },
     "counterfactual": {
       "video": "scraping_1h_03_f085cf086_counterfactual.mp4",
-      "source_clip": "clip_086_aligned.mp4",
-      "dataset": "v3_aligned",
+      "source_clip": "clip_086.mp4",
       "caption": "A metal spoon scrapes the sidewall of a cardboard lid"
     },
     "hit_times": [
@@ -1946,7 +1810,6 @@
     "factual": {
       "video": "stairwell_consistency_2h_v1.mp4",
       "source_clip": "clip_074.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "hit_times": [
@@ -1968,7 +1831,6 @@
     "factual": {
       "video": "stairwell_consistency_3h_v2.mp4",
       "source_clip": "clip_076.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "hit_times": [
@@ -1991,7 +1853,6 @@
     "factual": {
       "video": "stairwell_consistency_3h.mp4",
       "source_clip": "clip_075.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "hit_times": [
@@ -2014,13 +1875,11 @@
     "factual": {
       "video": "env_stairwell_to_cushioned_2h_factual.mp4",
       "source_clip": "clip_074.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "counterfactual": {
       "video": "env_stairwell_to_cushioned_2h_counterfactual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "v2_rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -2040,13 +1899,11 @@
     "factual": {
       "video": "env_stairwell_to_cushioned_3h_factual.mp4",
       "source_clip": "clip_075.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "counterfactual": {
       "video": "env_stairwell_to_cushioned_3h_counterfactual.mp4",
       "source_clip": "clip_035.mp4",
-      "dataset": "v2_rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -2067,13 +1924,11 @@
     "factual": {
       "video": "env_cushioned_to_stairwell_3h_v1_factual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "v2_rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "counterfactual": {
       "video": "env_cushioned_to_stairwell_3h_v1_counterfactual.mp4",
       "source_clip": "clip_075.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "hit_times": [
@@ -2094,13 +1949,11 @@
     "factual": {
       "video": "env_cushioned_to_stairwell_3h_v2_factual.mp4",
       "source_clip": "clip_036.mp4",
-      "dataset": "v2_rotated",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "counterfactual": {
       "video": "env_cushioned_to_stairwell_3h_v2_counterfactual.mp4",
       "source_clip": "clip_076.mp4",
-      "dataset": "v3",
       "caption": "A hand claps against a backdrop of a stairwell"
     },
     "hit_times": [
@@ -2121,7 +1974,6 @@
     "factual": {
       "video": "wood_floor_consistency_2h.mp4",
       "source_clip": "clip_079.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a wooden floor"
     },
     "hit_times": [
@@ -2143,7 +1995,6 @@
     "factual": {
       "video": "wood_floor_consistency_3h.mp4",
       "source_clip": "clip_077.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a wooden floor"
     },
     "hit_times": [
@@ -2166,7 +2017,6 @@
     "factual": {
       "video": "cardboard_consistency_2h.mp4",
       "source_clip": "clip_083.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -2188,7 +2038,6 @@
     "factual": {
       "video": "cardboard_consistency_3h.mp4",
       "source_clip": "clip_082.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -2211,7 +2060,6 @@
     "factual": {
       "video": "carpet_consistency_3h.mp4",
       "source_clip": "clip_081.mp4",
-      "dataset": "v3",
       "caption": "A rubber slipper repeatedly taps a carpeted floor"
     },
     "hit_times": [
@@ -2234,7 +2082,6 @@
     "factual": {
       "video": "empty_jar_consistency_2h.mp4",
       "source_clip": "clip_062.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "hit_times": [
@@ -2256,7 +2103,6 @@
     "factual": {
       "video": "empty_jar_consistency_3h.mp4",
       "source_clip": "clip_059.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large, empty, clear glass jar"
     },
     "hit_times": [
@@ -2279,7 +2125,6 @@
     "factual": {
       "video": "partial_jar_consistency_2h.mp4",
       "source_clip": "clip_065.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -2301,7 +2146,6 @@
     "factual": {
       "video": "partial_jar_consistency_3h.mp4",
       "source_clip": "clip_064.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar partially filled with fluid."
     },
     "hit_times": [
@@ -2324,7 +2168,6 @@
     "factual": {
       "video": "full_jar_consistency_2h.mp4",
       "source_clip": "clip_068.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -2346,7 +2189,6 @@
     "factual": {
       "video": "full_jar_consistency_3h.mp4",
       "source_clip": "clip_067.mp4",
-      "dataset": "v3",
       "caption": "A metal spoon repeatedly taps a large glass jar completely filled with fluid."
     },
     "hit_times": [
@@ -2369,7 +2211,6 @@
     "factual": {
       "video": "metal_stick_consistency_2h.mp4",
       "source_clip": "clip_071.mp4",
-      "dataset": "v3",
       "caption": "A metal stick hits another dangling metal stick"
     },
     "hit_times": [
@@ -2390,7 +2231,6 @@
     "factual": {
       "video": "guitar_clip_094_ascending.mp4",
       "source_clip": "clip_094.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of ascending notes on a guitar",
       "duration": 7.541
     },
@@ -2413,7 +2253,6 @@
     "factual": {
       "video": "guitar_clip_095_ascending.mp4",
       "source_clip": "clip_095.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of ascending notes on a guitar",
       "duration": 7.908
     },
@@ -2436,7 +2275,6 @@
     "factual": {
       "video": "guitar_clip_096_ascending.mp4",
       "source_clip": "clip_096.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of ascending notes on a guitar",
       "duration": 9.142
     },
@@ -2459,7 +2297,6 @@
     "factual": {
       "video": "guitar_clip_100_ascending.mp4",
       "source_clip": "clip_100.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of ascending notes on a guitar",
       "duration": 8.976
     },
@@ -2482,7 +2319,6 @@
     "factual": {
       "video": "guitar_clip_101_ascending.mp4",
       "source_clip": "clip_101.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of ascending notes on a guitar",
       "duration": 8.642
     },
@@ -2505,7 +2341,6 @@
     "factual": {
       "video": "guitar_clip_097_descending.mp4",
       "source_clip": "clip_097.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of descending notes on a guitar",
       "duration": 8.175
     },
@@ -2528,7 +2363,6 @@
     "factual": {
       "video": "guitar_clip_098_descending.mp4",
       "source_clip": "clip_098.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of descending notes on a guitar",
       "duration": 8.008
     },
@@ -2551,7 +2385,6 @@
     "factual": {
       "video": "guitar_clip_099_descending.mp4",
       "source_clip": "clip_099.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of descending notes on a guitar",
       "duration": 7.574
     },
@@ -2574,7 +2407,6 @@
     "factual": {
       "video": "guitar_clip_102_descending.mp4",
       "source_clip": "clip_102.mp4",
-      "dataset": "v3",
       "caption": "A man plays a sequence of descending notes on a guitar",
       "duration": 8.675
     },
@@ -2597,13 +2429,11 @@
     "factual": {
       "video": "striker_1h_01_f104cf106_factual.mp4",
       "source_clip": "clip_104.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_01_f104cf106_counterfactual.mp4",
       "source_clip": "clip_106.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2631,13 +2461,11 @@
     "factual": {
       "video": "striker_1h_02_f104cf107_factual.mp4",
       "source_clip": "clip_104.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_02_f104cf107_counterfactual.mp4",
       "source_clip": "clip_107.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2665,13 +2493,11 @@
     "factual": {
       "video": "striker_1h_03_f105cf106_factual.mp4",
       "source_clip": "clip_105.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_03_f105cf106_counterfactual.mp4",
       "source_clip": "clip_106.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2699,13 +2525,11 @@
     "factual": {
       "video": "striker_1h_04_f105cf107_factual.mp4",
       "source_clip": "clip_105.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_04_f105cf107_counterfactual.mp4",
       "source_clip": "clip_107.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2733,13 +2557,11 @@
     "factual": {
       "video": "striker_1h_05_f106cf104_factual.mp4",
       "source_clip": "clip_106.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_05_f106cf104_counterfactual.mp4",
       "source_clip": "clip_104.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2767,13 +2589,11 @@
     "factual": {
       "video": "striker_1h_06_f107cf105_factual.mp4",
       "source_clip": "clip_107.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_1h_06_f107cf105_counterfactual.mp4",
       "source_clip": "clip_105.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2801,13 +2621,11 @@
     "factual": {
       "video": "striker_2h_01_f111cf113_factual.mp4",
       "source_clip": "clip_111.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_2h_01_f111cf113_counterfactual.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2841,13 +2659,11 @@
     "factual": {
       "video": "striker_2h_02_f112cf113_factual.mp4",
       "source_clip": "clip_112.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_2h_02_f112cf113_counterfactual.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2881,13 +2697,11 @@
     "factual": {
       "video": "striker_2h_03_f113cf111_factual.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_2h_03_f113cf111_counterfactual.mp4",
       "source_clip": "clip_111.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2921,13 +2735,11 @@
     "factual": {
       "video": "striker_3h_01_f110cf115_factual.mp4",
       "source_clip": "clip_110.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_3h_01_f110cf115_counterfactual.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -2964,13 +2776,11 @@
     "factual": {
       "video": "striker_3h_02_f110cf114_factual.mp4",
       "source_clip": "clip_110.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_3h_02_f110cf114_counterfactual.mp4",
       "source_clip": "clip_114.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3007,13 +2817,11 @@
     "factual": {
       "video": "striker_3h_03_f115cf110_factual.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "striker_3h_03_f115cf110_counterfactual.mp4",
       "source_clip": "clip_110.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3050,13 +2858,11 @@
     "factual": {
       "video": "scraping_1h_01_f104cf108_factual.mp4",
       "source_clip": "clip_104.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_01_f104cf108_counterfactual.mp4",
       "source_clip": "clip_108.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3084,13 +2890,11 @@
     "factual": {
       "video": "scraping_1h_02_f105cf109_factual.mp4",
       "source_clip": "clip_105.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_02_f105cf109_counterfactual.mp4",
       "source_clip": "clip_109.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3118,13 +2922,11 @@
     "factual": {
       "video": "scraping_1h_03_f106cf108_factual.mp4",
       "source_clip": "clip_106.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_03_f106cf108_counterfactual.mp4",
       "source_clip": "clip_108.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3152,13 +2954,11 @@
     "factual": {
       "video": "scraping_1h_04_f107cf109_factual.mp4",
       "source_clip": "clip_107.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_04_f107cf109_counterfactual.mp4",
       "source_clip": "clip_109.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3186,13 +2986,11 @@
     "factual": {
       "video": "scraping_1h_05_f108cf104_factual.mp4",
       "source_clip": "clip_108.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_05_f108cf104_counterfactual.mp4",
       "source_clip": "clip_104.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3220,13 +3018,11 @@
     "factual": {
       "video": "scraping_1h_06_f109cf107_factual.mp4",
       "source_clip": "clip_109.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_1h_06_f109cf107_counterfactual.mp4",
       "source_clip": "clip_107.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3254,13 +3050,11 @@
     "factual": {
       "video": "scraping_2h_01_f113cf116_factual.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_2h_01_f113cf116_counterfactual.mp4",
       "source_clip": "clip_116.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3294,13 +3088,11 @@
     "factual": {
       "video": "scraping_2h_02_f116cf113_factual.mp4",
       "source_clip": "clip_116.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_2h_02_f116cf113_counterfactual.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3334,13 +3126,11 @@
     "factual": {
       "video": "scraping_3h_01_f115cf117_factual.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_3h_01_f115cf117_counterfactual.mp4",
       "source_clip": "clip_117.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3377,13 +3167,11 @@
     "factual": {
       "video": "scraping_3h_02_f115cf118_factual.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_3h_02_f115cf118_counterfactual.mp4",
       "source_clip": "clip_118.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3420,13 +3208,11 @@
     "factual": {
       "video": "scraping_3h_03_f117cf115_factual.mp4",
       "source_clip": "clip_117.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "scraping_3h_03_f117cf115_counterfactual.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -3463,13 +3249,11 @@
     "factual": {
       "video": "config_1h_01_f120cf122_factual.mp4",
       "source_clip": "clip_120.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps the surface of a cast iron pan suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_1h_01_f120cf122_counterfactual.mp4",
       "source_clip": "clip_122.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -3495,13 +3279,11 @@
     "factual": {
       "video": "config_1h_02_f122cf120_factual.mp4",
       "source_clip": "clip_122.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps the surface of a cast iron pan sitting on the stove"
     },
     "counterfactual": {
       "video": "config_1h_02_f122cf120_counterfactual.mp4",
       "source_clip": "clip_120.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps the surface of a cast iron pan suspended in mid-air"
     },
     "hit_times": [
@@ -3527,13 +3309,11 @@
     "factual": {
       "video": "config_2h_01_f119cf123_factual.mp4",
       "source_clip": "clip_119.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_2h_01_f119cf123_counterfactual.mp4",
       "source_clip": "clip_123.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -3565,13 +3345,11 @@
     "factual": {
       "video": "config_2h_02_f121cf123_factual.mp4",
       "source_clip": "clip_121.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_2h_02_f121cf123_counterfactual.mp4",
       "source_clip": "clip_123.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -3603,13 +3381,11 @@
     "factual": {
       "video": "config_2h_03_f119cf124_factual.mp4",
       "source_clip": "clip_119.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_2h_03_f119cf124_counterfactual.mp4",
       "source_clip": "clip_124.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -3641,13 +3417,11 @@
     "factual": {
       "video": "config_2h_04_f123cf119_factual.mp4",
       "source_clip": "clip_123.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "counterfactual": {
       "video": "config_2h_04_f123cf119_counterfactual.mp4",
       "source_clip": "clip_119.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan suspended in mid-air"
     },
     "hit_times": [
@@ -3679,13 +3453,11 @@
     "factual": {
       "video": "config_1h_03_f126cf128_factual.mp4",
       "source_clip": "clip_126.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_1h_03_f126cf128_counterfactual.mp4",
       "source_clip": "clip_128.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -3711,13 +3483,11 @@
     "factual": {
       "video": "config_1h_04_f128cf126_factual.mp4",
       "source_clip": "clip_128.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "config_1h_04_f128cf126_counterfactual.mp4",
       "source_clip": "clip_126.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -3743,13 +3513,11 @@
     "factual": {
       "video": "config_2h_05_f125cf130_factual.mp4",
       "source_clip": "clip_125.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_2h_05_f125cf130_counterfactual.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -3781,13 +3549,11 @@
     "factual": {
       "video": "config_2h_06_f130cf125_factual.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "config_2h_06_f130cf125_counterfactual.mp4",
       "source_clip": "clip_125.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -3819,13 +3585,11 @@
     "factual": {
       "video": "config_3h_01_f127cf129_factual.mp4",
       "source_clip": "clip_127.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_3h_01_f127cf129_counterfactual.mp4",
       "source_clip": "clip_129.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -3860,13 +3624,11 @@
     "factual": {
       "video": "config_3h_02_f129cf127_factual.mp4",
       "source_clip": "clip_129.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "config_3h_02_f129cf127_counterfactual.mp4",
       "source_clip": "clip_127.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -3901,13 +3663,11 @@
     "factual": {
       "video": "surface_1h_01_f128cf131_factual.mp4",
       "source_clip": "clip_128.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "surface_1h_01_f128cf131_counterfactual.mp4",
       "source_clip": "clip_131.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on a pile of soft towels"
     },
     "hit_times": [
@@ -3935,13 +3695,11 @@
     "factual": {
       "video": "surface_1h_02_f131cf128_factual.mp4",
       "source_clip": "clip_131.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on a pile of soft towels"
     },
     "counterfactual": {
       "video": "surface_1h_02_f131cf128_counterfactual.mp4",
       "source_clip": "clip_128.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -3969,13 +3727,11 @@
     "factual": {
       "video": "surface_2h_01_f130cf132_factual.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "surface_2h_01_f130cf132_counterfactual.mp4",
       "source_clip": "clip_132.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4009,13 +3765,11 @@
     "factual": {
       "video": "surface_2h_02_f130cf134_factual.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "surface_2h_02_f130cf134_counterfactual.mp4",
       "source_clip": "clip_134.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4049,13 +3803,11 @@
     "factual": {
       "video": "surface_2h_03_f132cf130_factual.mp4",
       "source_clip": "clip_132.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "counterfactual": {
       "video": "surface_2h_03_f132cf130_counterfactual.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -4089,13 +3841,11 @@
     "factual": {
       "video": "surface_3h_01_f129cf133_factual.mp4",
       "source_clip": "clip_129.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "counterfactual": {
       "video": "surface_3h_01_f129cf133_counterfactual.mp4",
       "source_clip": "clip_133.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4132,13 +3882,11 @@
     "factual": {
       "video": "surface_3h_02_f133cf129_factual.mp4",
       "source_clip": "clip_133.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "counterfactual": {
       "video": "surface_3h_02_f133cf129_counterfactual.mp4",
       "source_clip": "clip_129.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -4175,13 +3923,11 @@
     "factual": {
       "video": "config_1h_05_f126cf131_factual.mp4",
       "source_clip": "clip_126.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_1h_05_f126cf131_counterfactual.mp4",
       "source_clip": "clip_131.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on a pile of soft towels"
     },
     "hit_times": [
@@ -4208,13 +3954,11 @@
     "factual": {
       "video": "config_1h_06_f131cf126_factual.mp4",
       "source_clip": "clip_131.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid lying flat on a pile of soft towels"
     },
     "counterfactual": {
       "video": "config_1h_06_f131cf126_counterfactual.mp4",
       "source_clip": "clip_126.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -4241,13 +3985,11 @@
     "factual": {
       "video": "config_2h_07_f125cf132_factual.mp4",
       "source_clip": "clip_125.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_2h_07_f125cf132_counterfactual.mp4",
       "source_clip": "clip_132.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4280,13 +4022,11 @@
     "factual": {
       "video": "config_2h_08_f132cf125_factual.mp4",
       "source_clip": "clip_132.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "counterfactual": {
       "video": "config_2h_08_f132cf125_counterfactual.mp4",
       "source_clip": "clip_125.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -4319,13 +4059,11 @@
     "factual": {
       "video": "config_3h_03_f127cf133_factual.mp4",
       "source_clip": "clip_127.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "counterfactual": {
       "video": "config_3h_03_f127cf133_counterfactual.mp4",
       "source_clip": "clip_133.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4361,13 +4099,11 @@
     "factual": {
       "video": "config_3h_04_f133cf127_factual.mp4",
       "source_clip": "clip_133.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "counterfactual": {
       "video": "config_3h_04_f133cf127_counterfactual.mp4",
       "source_clip": "clip_127.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -4403,7 +4139,6 @@
     "factual": {
       "video": "glass_cups_clip_137_ascending.mp4",
       "source_clip": "clip_137.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "hit_times": [
@@ -4424,7 +4159,6 @@
     "factual": {
       "video": "glass_cups_clip_138_descending.mp4",
       "source_clip": "clip_138.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "hit_times": [
@@ -4445,7 +4179,6 @@
     "factual": {
       "video": "glass_cups_clip_140_ascending.mp4",
       "source_clip": "clip_140.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "hit_times": [
@@ -4466,7 +4199,6 @@
     "factual": {
       "video": "glass_cups_clip_139_descending.mp4",
       "source_clip": "clip_139.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "hit_times": [
@@ -4487,13 +4219,11 @@
     "factual": {
       "video": "striker_3h_04_f137cf140_factual.mp4",
       "source_clip": "clip_137.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "counterfactual": {
       "video": "striker_3h_04_f137cf140_counterfactual.mp4",
       "source_clip": "clip_140.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "hit_times": [
@@ -4530,13 +4260,11 @@
     "factual": {
       "video": "striker_3h_05_f138cf139_factual.mp4",
       "source_clip": "clip_138.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "counterfactual": {
       "video": "striker_3h_05_f138cf139_counterfactual.mp4",
       "source_clip": "clip_139.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "hit_times": [
@@ -4573,13 +4301,11 @@
     "factual": {
       "video": "striker_3h_06_f140cf137_factual.mp4",
       "source_clip": "clip_140.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "counterfactual": {
       "video": "striker_3h_06_f140cf137_counterfactual.mp4",
       "source_clip": "clip_137.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch increases with each tap."
     },
     "hit_times": [
@@ -4616,13 +4342,11 @@
     "factual": {
       "video": "striker_3h_07_f139cf138_factual.mp4",
       "source_clip": "clip_139.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "counterfactual": {
       "video": "striker_3h_07_f139cf138_counterfactual.mp4",
       "source_clip": "clip_138.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps several glass cups filled to different levels of yellow liquid. The resulting pitch decreases with each tap."
     },
     "hit_times": [
@@ -4659,7 +4383,6 @@
     "factual": {
       "video": "metal_scrape_consistency_2h_v1.mp4",
       "source_clip": "clip_111.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4680,7 +4403,6 @@
     "factual": {
       "video": "metal_scrape_consistency_2h_v2.mp4",
       "source_clip": "clip_112.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4701,7 +4423,6 @@
     "factual": {
       "video": "metal_scrape_consistency_3h.mp4",
       "source_clip": "clip_110.mp4",
-      "dataset": "v5",
       "caption": "A metal spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4723,7 +4444,6 @@
     "factual": {
       "video": "wood_scrape_consistency_2h.mp4",
       "source_clip": "clip_113.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4744,7 +4464,6 @@
     "factual": {
       "video": "wood_scrape_consistency_3h.mp4",
       "source_clip": "clip_115.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly scrapes the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4766,7 +4485,6 @@
     "factual": {
       "video": "sponge_scrub_consistency_2h.mp4",
       "source_clip": "clip_116.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4787,7 +4505,6 @@
     "factual": {
       "video": "sponge_scrub_consistency_3h.mp4",
       "source_clip": "clip_117.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge repeatedly scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -4809,7 +4526,6 @@
     "factual": {
       "video": "pan_suspended_consistency_2h.mp4",
       "source_clip": "clip_119.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan suspended in mid-air"
     },
     "hit_times": [
@@ -4830,7 +4546,6 @@
     "factual": {
       "video": "pan_stove_consistency_2h.mp4",
       "source_clip": "clip_123.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -4851,7 +4566,6 @@
     "factual": {
       "video": "pan_stove_consistency_3h.mp4",
       "source_clip": "clip_124.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps the surface of a cast iron pan sitting on the stove"
     },
     "hit_times": [
@@ -4873,7 +4587,6 @@
     "factual": {
       "video": "lid_suspended_consistency_2h.mp4",
       "source_clip": "clip_125.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -4894,7 +4607,6 @@
     "factual": {
       "video": "lid_suspended_consistency_3h.mp4",
       "source_clip": "clip_127.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid suspended in mid-air"
     },
     "hit_times": [
@@ -4916,7 +4628,6 @@
     "factual": {
       "video": "lid_stove_consistency_2h.mp4",
       "source_clip": "clip_130.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -4937,7 +4648,6 @@
     "factual": {
       "video": "lid_stove_consistency_3h.mp4",
       "source_clip": "clip_129.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on the surface of a stove"
     },
     "hit_times": [
@@ -4959,7 +4669,6 @@
     "factual": {
       "video": "lid_towels_consistency_2h_v1.mp4",
       "source_clip": "clip_132.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -4980,7 +4689,6 @@
     "factual": {
       "video": "lid_towels_consistency_2h_v2.mp4",
       "source_clip": "clip_134.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -5001,7 +4709,6 @@
     "factual": {
       "video": "lid_towels_consistency_3h.mp4",
       "source_clip": "clip_133.mp4",
-      "dataset": "v5",
       "caption": "A wooden spatula repeatedly taps a steel pot lid lying flat on a pile of towels"
     },
     "hit_times": [
@@ -5023,13 +4730,11 @@
     "factual": {
       "video": "env_1h_01_f156cf155_factual.mp4",
       "source_clip": "clip_156.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "counterfactual": {
       "video": "env_1h_01_f156cf155_counterfactual.mp4",
       "source_clip": "clip_155.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on the wooden floor of a bedroom"
     },
     "hit_times": [
@@ -5056,13 +4761,11 @@
     "factual": {
       "video": "env_1h_02_f156cf151_factual.mp4",
       "source_clip": "clip_156.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "counterfactual": {
       "video": "env_1h_02_f156cf151_counterfactual.mp4",
       "source_clip": "clip_151.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on the wooden floor of a bedroom"
     },
     "hit_times": [
@@ -5089,13 +4792,11 @@
     "factual": {
       "video": "env_1h_03_f146cf154_factual.mp4",
       "source_clip": "clip_146.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bathroom"
     },
     "counterfactual": {
       "video": "env_1h_03_f146cf154_counterfactual.mp4",
       "source_clip": "clip_154.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "hit_times": [
@@ -5122,13 +4823,11 @@
     "factual": {
       "video": "env_1h_04_f149cf154_factual.mp4",
       "source_clip": "clip_149.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bathroom"
     },
     "counterfactual": {
       "video": "env_1h_04_f149cf154_counterfactual.mp4",
       "source_clip": "clip_154.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "hit_times": [
@@ -5155,13 +4854,11 @@
     "factual": {
       "video": "env_2h_01_f141cf150_factual.mp4",
       "source_clip": "clip_141.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "counterfactual": {
       "video": "env_2h_01_f141cf150_counterfactual.mp4",
       "source_clip": "clip_150.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on the wooden floor of a bedroom"
     },
     "hit_times": [
@@ -5194,13 +4891,11 @@
     "factual": {
       "video": "env_2h_02_f142cf150_factual.mp4",
       "source_clip": "clip_142.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "counterfactual": {
       "video": "env_2h_02_f142cf150_counterfactual.mp4",
       "source_clip": "clip_150.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on the wooden floor of a bedroom"
     },
     "hit_times": [
@@ -5233,13 +4928,11 @@
     "factual": {
       "video": "env_2h_03_f144cf152_factual.mp4",
       "source_clip": "clip_144.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping repeatedly in the bathroom"
     },
     "counterfactual": {
       "video": "env_2h_03_f144cf152_counterfactual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "hit_times": [
@@ -5272,13 +4965,11 @@
     "factual": {
       "video": "env_3h_01_f145cf153_factual.mp4",
       "source_clip": "clip_145.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping repeatedly in the bathroom"
     },
     "counterfactual": {
       "video": "env_3h_01_f145cf153_counterfactual.mp4",
       "source_clip": "clip_153.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "hit_times": [
@@ -5314,13 +5005,11 @@
     "factual": {
       "video": "env_2h_04_f150cf143_factual.mp4",
       "source_clip": "clip_150.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on the wooden floor of a bedroom"
     },
     "counterfactual": {
       "video": "env_2h_04_f150cf143_counterfactual.mp4",
       "source_clip": "clip_143.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "hit_times": [
@@ -5353,13 +5042,11 @@
     "factual": {
       "video": "env_2h_05_f152cf148_factual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_2h_05_f152cf148_counterfactual.mp4",
       "source_clip": "clip_148.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping repeatedly in the bathroom"
     },
     "hit_times": [
@@ -5392,13 +5079,11 @@
     "factual": {
       "video": "env_3h_02_f153cf147_factual.mp4",
       "source_clip": "clip_153.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_3h_02_f153cf147_counterfactual.mp4",
       "source_clip": "clip_147.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping repeatedly in the bathroom"
     },
     "hit_times": [
@@ -5434,13 +5119,11 @@
     "factual": {
       "video": "env_1h_05_f154cf191_factual.mp4",
       "source_clip": "clip_154.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_1h_05_f154cf191_counterfactual.mp4",
       "source_clip": "clip_191.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -5467,13 +5150,11 @@
     "factual": {
       "video": "env_2h_06_f152cf193_factual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_2h_06_f152cf193_counterfactual.mp4",
       "source_clip": "clip_193.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -5506,13 +5187,11 @@
     "factual": {
       "video": "env_2h_07_f152cf194_factual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_2h_07_f152cf194_counterfactual.mp4",
       "source_clip": "clip_194.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -5545,13 +5224,11 @@
     "factual": {
       "video": "env_2h_08_f152cf192_factual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "counterfactual": {
       "video": "env_2h_08_f152cf192_counterfactual.mp4",
       "source_clip": "clip_192.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -5584,13 +5261,11 @@
     "factual": {
       "video": "env_2h_09_f192cf152_factual.mp4",
       "source_clip": "clip_192.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "counterfactual": {
       "video": "env_2h_09_f192cf152_counterfactual.mp4",
       "source_clip": "clip_152.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping in the bedroom with a backdrop of cushioned bedding"
     },
     "hit_times": [
@@ -5623,13 +5298,11 @@
     "factual": {
       "video": "fullness_1h_01_f157cf158_factual.mp4",
       "source_clip": "clip_157.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps an empty glass cup sitting on a wooden table in the kitchen"
     },
     "counterfactual": {
       "video": "fullness_1h_01_f157cf158_counterfactual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "hit_times": [
@@ -5657,13 +5330,11 @@
     "factual": {
       "video": "fullness_1h_02_f157cf159_factual.mp4",
       "source_clip": "clip_157.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps an empty glass cup sitting on a wooden table in the kitchen"
     },
     "counterfactual": {
       "video": "fullness_1h_02_f157cf159_counterfactual.mp4",
       "source_clip": "clip_159.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with a green liquid."
     },
     "hit_times": [
@@ -5691,13 +5362,11 @@
     "factual": {
       "video": "fullness_1h_03_f158cf157_factual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "counterfactual": {
       "video": "fullness_1h_03_f158cf157_counterfactual.mp4",
       "source_clip": "clip_157.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps an empty glass cup sitting on a wooden table in the kitchen"
     },
     "hit_times": [
@@ -5725,13 +5394,11 @@
     "factual": {
       "video": "fullness_1h_04_f159cf157_factual.mp4",
       "source_clip": "clip_159.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with a green liquid."
     },
     "counterfactual": {
       "video": "fullness_1h_04_f159cf157_counterfactual.mp4",
       "source_clip": "clip_157.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps an empty glass cup sitting on a wooden table in the kitchen"
     },
     "hit_times": [
@@ -5759,13 +5426,11 @@
     "factual": {
       "video": "striker_1h_07_f158cf160_factual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "counterfactual": {
       "video": "striker_1h_07_f158cf160_counterfactual.mp4",
       "source_clip": "clip_160.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "hit_times": [
@@ -5793,13 +5458,11 @@
     "factual": {
       "video": "striker_1h_08_f158cf161_factual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "counterfactual": {
       "video": "striker_1h_08_f158cf161_counterfactual.mp4",
       "source_clip": "clip_161.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "hit_times": [
@@ -5827,13 +5490,11 @@
     "factual": {
       "video": "striker_1h_09_f160cf158_factual.mp4",
       "source_clip": "clip_160.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "counterfactual": {
       "video": "striker_1h_09_f160cf158_counterfactual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "hit_times": [
@@ -5861,13 +5522,11 @@
     "factual": {
       "video": "striker_1h_10_f161cf158_factual.mp4",
       "source_clip": "clip_161.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "counterfactual": {
       "video": "striker_1h_10_f161cf158_counterfactual.mp4",
       "source_clip": "clip_158.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass cup sitting on a wooden table in the kitchen. The glass cup is half full with clear water."
     },
     "hit_times": [
@@ -5895,13 +5554,11 @@
     "factual": {
       "video": "striker_1h_11_f162cf163_factual.mp4",
       "source_clip": "clip_162.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_11_f162cf163_counterfactual.mp4",
       "source_clip": "clip_163.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -5929,13 +5586,11 @@
     "factual": {
       "video": "striker_1h_12_f162cf164_factual.mp4",
       "source_clip": "clip_162.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_12_f162cf164_counterfactual.mp4",
       "source_clip": "clip_164.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -5963,13 +5618,11 @@
     "factual": {
       "video": "striker_1h_13_f163cf162_factual.mp4",
       "source_clip": "clip_163.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_13_f163cf162_counterfactual.mp4",
       "source_clip": "clip_162.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -5997,13 +5650,11 @@
     "factual": {
       "video": "striker_1h_14_f164cf162_factual.mp4",
       "source_clip": "clip_164.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_14_f164cf162_counterfactual.mp4",
       "source_clip": "clip_162.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass pot lid sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6031,13 +5682,11 @@
     "factual": {
       "video": "striker_1h_15_f165cf166_factual.mp4",
       "source_clip": "clip_165.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_15_f165cf166_counterfactual.mp4",
       "source_clip": "clip_166.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6065,13 +5714,11 @@
     "factual": {
       "video": "striker_1h_16_f165cf167_factual.mp4",
       "source_clip": "clip_165.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_16_f165cf167_counterfactual.mp4",
       "source_clip": "clip_167.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6099,13 +5746,11 @@
     "factual": {
       "video": "striker_1h_17_f166cf165_factual.mp4",
       "source_clip": "clip_166.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_17_f166cf165_counterfactual.mp4",
       "source_clip": "clip_165.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6133,13 +5778,11 @@
     "factual": {
       "video": "striker_1h_18_f167cf165_factual.mp4",
       "source_clip": "clip_167.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_18_f167cf165_counterfactual.mp4",
       "source_clip": "clip_165.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan sitting upside down on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6167,13 +5810,11 @@
     "factual": {
       "video": "striker_1h_19_f170cf168_factual.mp4",
       "source_clip": "clip_170.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_19_f170cf168_counterfactual.mp4",
       "source_clip": "clip_168.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6201,13 +5842,11 @@
     "factual": {
       "video": "striker_1h_20_f170cf169_factual.mp4",
       "source_clip": "clip_170.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_20_f170cf169_counterfactual.mp4",
       "source_clip": "clip_169.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6235,13 +5874,11 @@
     "factual": {
       "video": "striker_1h_21_f168cf170_factual.mp4",
       "source_clip": "clip_168.mp4",
-      "dataset": "v5",
       "caption": "A wooden spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_21_f168cf170_counterfactual.mp4",
       "source_clip": "clip_170.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6269,13 +5906,11 @@
     "factual": {
       "video": "striker_1h_22_f169cf170_factual.mp4",
       "source_clip": "clip_169.mp4",
-      "dataset": "v5",
       "caption": "A white plastic spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "striker_1h_22_f169cf170_counterfactual.mp4",
       "source_clip": "clip_170.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board sitting on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6303,13 +5938,11 @@
     "factual": {
       "video": "config_2h_09_f171cf173_factual.mp4",
       "source_clip": "clip_171.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan held in the air"
     },
     "counterfactual": {
       "video": "config_2h_09_f171cf173_counterfactual.mp4",
       "source_clip": "clip_173.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6341,13 +5974,11 @@
     "factual": {
       "video": "config_2h_10_f173cf171_factual.mp4",
       "source_clip": "clip_173.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "config_2h_10_f173cf171_counterfactual.mp4",
       "source_clip": "clip_171.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan held in the air"
     },
     "hit_times": [
@@ -6379,13 +6010,11 @@
     "factual": {
       "video": "config_1h_07_f172cf171_factual.mp4",
       "source_clip": "clip_172.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "config_1h_07_f172cf171_counterfactual.mp4",
       "source_clip": "clip_171.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan held in the air"
     },
     "hit_times": [
@@ -6411,13 +6040,11 @@
     "factual": {
       "video": "config_1h_08_f174cf175_factual.mp4",
       "source_clip": "clip_174.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board dangling in midair, held by someone's hand."
     },
     "counterfactual": {
       "video": "config_1h_08_f174cf175_counterfactual.mp4",
       "source_clip": "clip_175.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6443,13 +6070,11 @@
     "factual": {
       "video": "config_1h_09_f175cf174_factual.mp4",
       "source_clip": "clip_175.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "config_1h_09_f175cf174_counterfactual.mp4",
       "source_clip": "clip_174.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board dangling in midair, held by someone's hand."
     },
     "hit_times": [
@@ -6475,13 +6100,11 @@
     "factual": {
       "video": "config_2h_11_f177cf176_factual.mp4",
       "source_clip": "clip_177.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board dangling in midair, held by someone's hand."
     },
     "counterfactual": {
       "video": "config_2h_11_f177cf176_counterfactual.mp4",
       "source_clip": "clip_176.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6513,13 +6136,11 @@
     "factual": {
       "video": "config_2h_12_f176cf177_factual.mp4",
       "source_clip": "clip_176.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "config_2h_12_f176cf177_counterfactual.mp4",
       "source_clip": "clip_177.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board dangling in midair, held by someone's hand."
     },
     "hit_times": [
@@ -6551,13 +6172,11 @@
     "factual": {
       "video": "surface_1h_03_f172cf175_factual.mp4",
       "source_clip": "clip_172.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "surface_1h_03_f172cf175_counterfactual.mp4",
       "source_clip": "clip_175.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6584,13 +6203,11 @@
     "factual": {
       "video": "surface_1h_04_f175cf172_factual.mp4",
       "source_clip": "clip_175.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "counterfactual": {
       "video": "surface_1h_04_f175cf172_counterfactual.mp4",
       "source_clip": "clip_172.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -6617,13 +6234,11 @@
     "factual": {
       "video": "surface_1h_05_f108cf180_factual.mp4",
       "source_clip": "clip_108.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "counterfactual": {
       "video": "surface_1h_05_f108cf180_counterfactual.mp4",
       "source_clip": "clip_180.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a sponge scrubs across the surface of a non-stick pan"
     },
     "hit_times": [
@@ -6649,13 +6264,11 @@
     "factual": {
       "video": "surface_1h_06_f180cf108_factual.mp4",
       "source_clip": "clip_180.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a sponge scrubs across the surface of a non-stick pan"
     },
     "counterfactual": {
       "video": "surface_1h_06_f180cf108_counterfactual.mp4",
       "source_clip": "clip_108.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a dish sponge scrubs across the surface of a cast iron pan"
     },
     "hit_times": [
@@ -6681,13 +6294,11 @@
     "factual": {
       "video": "scraping_2h_03_f178cf179_factual.mp4",
       "source_clip": "clip_178.mp4",
-      "dataset": "v5",
       "caption": "A plastic spatula scrapes across the surface of a non-stick pan"
     },
     "counterfactual": {
       "video": "scraping_2h_03_f178cf179_counterfactual.mp4",
       "source_clip": "clip_179.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a sponge scrubs across the surface of a non-stick pan"
     },
     "hit_times": [
@@ -6721,13 +6332,11 @@
     "factual": {
       "video": "scraping_2h_04_f179cf178_factual.mp4",
       "source_clip": "clip_179.mp4",
-      "dataset": "v5",
       "caption": "The rough side of a sponge scrubs across the surface of a non-stick pan"
     },
     "counterfactual": {
       "video": "scraping_2h_04_f179cf178_counterfactual.mp4",
       "source_clip": "clip_178.mp4",
-      "dataset": "v5",
       "caption": "A plastic spatula scrapes across the surface of a non-stick pan"
     },
     "hit_times": [
@@ -6761,13 +6370,11 @@
     "factual": {
       "video": "material_1h_01_f183cf182_factual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_01_f183cf182_counterfactual.mp4",
       "source_clip": "clip_182.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -6795,13 +6402,11 @@
     "factual": {
       "video": "material_1h_02_f183cf186_factual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_02_f183cf186_counterfactual.mp4",
       "source_clip": "clip_186.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -6829,13 +6434,11 @@
     "factual": {
       "video": "material_1h_03_f183cf187_factual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_03_f183cf187_counterfactual.mp4",
       "source_clip": "clip_187.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -6863,13 +6466,11 @@
     "factual": {
       "video": "material_1h_04_f183cf188_factual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_04_f183cf188_counterfactual.mp4",
       "source_clip": "clip_188.mp4",
-      "dataset": "v5",
       "caption": "A paper bag is torn by hand"
     },
     "hit_times": [
@@ -6896,13 +6497,11 @@
     "factual": {
       "video": "material_2h_01_f181cf190_factual.mp4",
       "source_clip": "clip_181.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_2h_01_f181cf190_counterfactual.mp4",
       "source_clip": "clip_190.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -6936,13 +6535,11 @@
     "factual": {
       "video": "material_2h_02_f189cf190_factual.mp4",
       "source_clip": "clip_189.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "counterfactual": {
       "video": "material_2h_02_f189cf190_counterfactual.mp4",
       "source_clip": "clip_190.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -6976,13 +6573,11 @@
     "factual": {
       "video": "material_1h_05_f182cf183_factual.mp4",
       "source_clip": "clip_182.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_05_f182cf183_counterfactual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "hit_times": [
@@ -7010,13 +6605,11 @@
     "factual": {
       "video": "material_1h_06_f187cf183_factual.mp4",
       "source_clip": "clip_187.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "counterfactual": {
       "video": "material_1h_06_f187cf183_counterfactual.mp4",
       "source_clip": "clip_183.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "hit_times": [
@@ -7044,13 +6637,11 @@
     "factual": {
       "video": "material_2h_03_f190cf181_factual.mp4",
       "source_clip": "clip_190.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "counterfactual": {
       "video": "material_2h_03_f190cf181_counterfactual.mp4",
       "source_clip": "clip_181.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "hit_times": [
@@ -7084,13 +6675,11 @@
     "factual": {
       "video": "material_2h_04_f190cf189_factual.mp4",
       "source_clip": "clip_190.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "counterfactual": {
       "video": "material_2h_04_f190cf189_counterfactual.mp4",
       "source_clip": "clip_189.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "hit_times": [
@@ -7124,7 +6713,6 @@
     "factual": {
       "video": "guitar_clip_184_ascending.mp4",
       "source_clip": "clip_184.mp4",
-      "dataset": "v5",
       "caption": "A man plays a sequence of ascending notes on a guitar"
     },
     "hit_times": [
@@ -7145,7 +6733,6 @@
     "factual": {
       "video": "guitar_clip_185_descending.mp4",
       "source_clip": "clip_185.mp4",
-      "dataset": "v5",
       "caption": "A man plays a sequence of descending notes on a guitar"
     },
     "hit_times": [
@@ -7166,7 +6753,6 @@
     "factual": {
       "video": "guitar_clip_195_ascending.mp4",
       "source_clip": "clip_195.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of ascending notes on guitar"
     },
     "hit_times": [
@@ -7188,7 +6774,6 @@
     "factual": {
       "video": "guitar_clip_196_descending.mp4",
       "source_clip": "clip_196.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of descending notes on guitar"
     },
     "hit_times": [
@@ -7209,7 +6794,6 @@
     "factual": {
       "video": "env_bathroom_jar_consistency_3h.mp4",
       "source_clip": "clip_143.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a glass jar sitting on a bathroom countertop"
     },
     "hit_times": [
@@ -7231,7 +6815,6 @@
     "factual": {
       "video": "env_stairwell_clap_consistency_4h.mp4",
       "source_clip": "clip_192.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -7254,7 +6837,6 @@
     "factual": {
       "video": "env_stairwell_clap_consistency_5h.mp4",
       "source_clip": "clip_194.mp4",
-      "dataset": "v5",
       "caption": "Hand clapping in a concrete stairwell"
     },
     "hit_times": [
@@ -7278,7 +6860,6 @@
     "factual": {
       "video": "pan_air_consistency_2h.mp4",
       "source_clip": "clip_171.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan held in the air"
     },
     "hit_times": [
@@ -7298,7 +6879,6 @@
     "factual": {
       "video": "pan_flat_consistency_2h.mp4",
       "source_clip": "clip_173.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a metal pan lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -7318,7 +6898,6 @@
     "factual": {
       "video": "board_dangle_consistency_2h.mp4",
       "source_clip": "clip_177.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board dangling in midair, held by someone's hand."
     },
     "hit_times": [
@@ -7338,7 +6917,6 @@
     "factual": {
       "video": "board_flat_consistency_2h.mp4",
       "source_clip": "clip_176.mp4",
-      "dataset": "v5",
       "caption": "A metal spoon taps a bamboo cutting board lying flat on a wooden table in the kitchen."
     },
     "hit_times": [
@@ -7358,7 +6936,6 @@
     "factual": {
       "video": "spatula_nonstick_consistency_2h.mp4",
       "source_clip": "clip_178.mp4",
-      "dataset": "v5",
       "caption": "A plastic spatula scrapes across the surface of a non-stick pan"
     },
     "hit_times": [
@@ -7379,7 +6956,6 @@
     "factual": {
       "video": "paper_tear_consistency_2h.mp4",
       "source_clip": "clip_189.mp4",
-      "dataset": "v5",
       "caption": "A piece of paper is torn by hand"
     },
     "hit_times": [
@@ -7400,7 +6976,6 @@
     "factual": {
       "video": "cardboard_tear_consistency_2h.mp4",
       "source_clip": "clip_190.mp4",
-      "dataset": "v5",
       "caption": "A piece of cardboard is torn by hand"
     },
     "hit_times": [
@@ -7421,13 +6996,11 @@
     "factual": {
       "video": "surface_1h_07_f078cf080_factual.mp4",
       "source_clip": "clip_078.mp4",
-      "dataset": "v5",
       "caption": "A rubber slipper taps a wooden floor"
     },
     "counterfactual": {
       "video": "surface_1h_07_f078cf080_counterfactual.mp4",
       "source_clip": "clip_080.mp4",
-      "dataset": "v5",
       "caption": "A rubber slipper taps a carpeted floor"
     },
     "hit_times": [
@@ -7455,13 +7028,11 @@
     "factual": {
       "video": "surface_1h_08_f078cf084_factual.mp4",
       "source_clip": "clip_078.mp4",
-      "dataset": "v5",
       "caption": "A rubber slipper taps a wooden floor"
     },
     "counterfactual": {
       "video": "surface_1h_08_f078cf084_counterfactual.mp4",
       "source_clip": "clip_084.mp4",
-      "dataset": "v5",
       "caption": "A rubber slipper taps a hollow-sounding cardboard structure"
     },
     "hit_times": [
@@ -7488,7 +7059,6 @@
     "factual": {
       "video": "piano_clip_028_descending.mp4",
       "source_clip": "clip_028.mp4",
-      "dataset": "v5",
       "caption": "Descending piano keys are played in succession"
     },
     "hit_times": [
@@ -7512,7 +7082,6 @@
     "factual": {
       "video": "clapping_consistency_4h.mp4",
       "source_clip": "clip_021.mp4",
-      "dataset": "v5",
       "caption": "Hands clapping repeatedly"
     },
     "hit_times": [
@@ -7535,7 +7104,6 @@
     "factual": {
       "video": "piano_chord_consistency_2h.mp4",
       "source_clip": "clip_031.mp4",
-      "dataset": "v5",
       "caption": "A piano chord is played twice"
     },
     "hit_times": [
@@ -7556,7 +7124,6 @@
     "factual": {
       "video": "door_consistency_4h.mp4",
       "source_clip": "clip_034.mp4",
-      "dataset": "v5",
       "caption": "A door is opened and closed repeatedly, with the sounds of unlatching and slamming each time"
     },
     "hit_times": [
@@ -7579,7 +7146,6 @@
     "factual": {
       "video": "clapping_cushion_consistency_5h.mp4",
       "source_clip": "clip_042.mp4",
-      "dataset": "v5",
       "caption": "A hand claps repeatedly against a backdrop of a cushioned surface"
     },
     "hit_times": [
@@ -7603,7 +7169,6 @@
     "factual": {
       "video": "knife_chopping_consistency_5h.mp4",
       "source_clip": "clip_048.mp4",
-      "dataset": "v5",
       "caption": "Sound of a knife chopping apple slices and hitting the wooden cutting board beneath"
     },
     "hit_times": [
@@ -7627,7 +7192,6 @@
     "factual": {
       "video": "switch_consistency_4h.mp4",
       "source_clip": "clip_049.mp4",
-      "dataset": "v5",
       "caption": "Sound of a switch being flipped on and off"
     },
     "hit_times": [
@@ -7650,7 +7214,6 @@
     "factual": {
       "video": "palm_smack_consistency_2h.mp4",
       "source_clip": "clip_055.mp4",
-      "dataset": "v5",
       "caption": "An open-palmed hand smacks the wooden surface of a stool repeatedly"
     },
     "hit_times": [
@@ -7671,7 +7234,6 @@
     "factual": {
       "video": "palm_smack_consistency_5h.mp4",
       "source_clip": "clip_056.mp4",
-      "dataset": "v5",
       "caption": "An open palm smacks the wooden surface of a stool repeatedly"
     },
     "hit_times": [
@@ -7695,7 +7257,6 @@
     "factual": {
       "video": "piano_clip_197_descending.mp4",
       "source_clip": "clip_197.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of descending notes on piano"
     },
     "hit_times": [
@@ -7716,7 +7277,6 @@
     "factual": {
       "video": "piano_clip_198_ascending.mp4",
       "source_clip": "clip_198.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of ascending notes on piano"
     },
     "hit_times": [
@@ -7738,7 +7298,6 @@
     "factual": {
       "video": "piano_clip_199_descending.mp4",
       "source_clip": "clip_199.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of descending notes on piano"
     },
     "hit_times": [
@@ -7760,7 +7319,6 @@
     "factual": {
       "video": "piano_clip_200_descending.mp4",
       "source_clip": "clip_200.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of descending notes on piano"
     },
     "hit_times": [
@@ -7782,7 +7340,6 @@
     "factual": {
       "video": "piano_clip_201_ascending.mp4",
       "source_clip": "clip_201.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of ascending notes on piano"
     },
     "hit_times": [
@@ -7804,7 +7361,6 @@
     "factual": {
       "video": "piano_clip_202_ascending.mp4",
       "source_clip": "clip_202.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of ascending notes on piano"
     },
     "hit_times": [
@@ -7826,7 +7382,6 @@
     "factual": {
       "video": "piano_clip_203_descending.mp4",
       "source_clip": "clip_203.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of descending notes on piano"
     },
     "hit_times": [
@@ -7848,7 +7403,6 @@
     "factual": {
       "video": "piano_clip_204_ascending.mp4",
       "source_clip": "clip_204.mp4",
-      "dataset": "v5",
       "caption": "Someone playing a series of ascending notes on piano"
     },
     "hit_times": [
