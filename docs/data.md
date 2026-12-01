@@ -11,8 +11,9 @@ The data is released under [CC BY-NC 4.0](../LICENSE-DATA) (non-commercial use, 
 | [`benchmark/physics_verified.json`](../benchmark/physics_verified.json) | FlatSounds-Physics, verified split (default): 302 test cases, 724 tests |
 | [`benchmark/physics_paper.json`](../benchmark/physics_paper.json) | FlatSounds-Physics, paper split (as published, with caption spelling fixed): 268 test cases, 620 tests |
 | [`benchmark/single.json`](../benchmark/single.json) | FlatSounds-Single clips: video, caption, duration and hit times |
+| `mmaudio_phys_captions/` ([Hugging Face](https://huggingface.co/datasets/Tinglok/FlatSounds)) | [MMAudio-Phys captions](#mmaudio-phys-captions): 254,994 clips of VGGSound, AudioCaps, The Greatest Hits and The Sound of Water. Not needed for evaluation |
 
-The videos keep their recorded sound; give your model only the video frames.
+Some videos keep their recorded sound and others have none; give your model only the video frames.
 
 The videos are 2.5-10 s long.
 
@@ -79,4 +80,29 @@ for split in ("verified", "paper"):  # a video in both splits has the same capti
                 videos.setdefault(case[side]["video"], (case[side]["caption"], case["duration"]))
 for clip in json.load(open("benchmark/single.json")).values():
     videos[clip["video"]] = (clip["caption"], clip["duration"])
+```
+
+## MMAudio-Phys Captions
+
+`mmaudio_phys_captions/` holds the physics-aware captions we made for MMAudio-Phys in the paper, written with custom prompts for Omni-Captioner. There is one Parquet file per dataset; the captions only, not the audio or video:
+
+| File | Clips | Splits |
+|---|---|---|
+| `VGGSound_final_captions.parquet` | 197,956 | 182,735 train, 15,221 test |
+| `AudioCaps_final_captions.parquet` | 53,014 | 53,014 train |
+| `Greatest_Hits_final_captions.parquet` | 2,995 | 2,895 train, 100 val |
+| `Sound_of_Water_final_captions.parquet` | 1,029 | 929 train, 100 val |
+
+Columns:
+
+- `video_id`: the clip in the source dataset: `{YouTube id}_{start s}` for VGGSound (start padded to 6 digits, e.g. `1iYVg_bSRcg_000139`) and AudioCaps (e.g. `TWLNYolz3cY_10`), the video name for The Greatest Hits and The Sound of Water.
+- `start_sec`, `end_sec` (The Greatest Hits and The Sound of Water only): the 10 s window of the video.
+- `split`: `train`, `val` or `test`.
+- `audio_caption`, `video_caption`: the captions of the audio and of the video.
+- `final_caption`: the physics-aware caption.
+
+To download only the captions:
+
+```bash
+hf download Tinglok/FlatSounds --repo-type dataset --include "mmaudio_phys_captions/*" --local-dir FlatSounds
 ```

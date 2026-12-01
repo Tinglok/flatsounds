@@ -17,6 +17,7 @@ FlatSounds tests whether video-to-audio (V2A) models get the physics of sound ri
 
 ## News
 
+- **2026-11**: We release the physics-aware captions we made for MMAudio-Phys (see [Data](#data)).
 - **2026-11**: We release FlatSounds-Physics **Verified**, a re-checked and extended version of the paper's test set. It is the default; please report results on it (see [What Changed in Verified](#what-changed-in-verified)).
 - **2026-11**: Evaluation code and data released.
 - **2026-02**: FlatSounds is accepted to CVPR 2026.
@@ -72,9 +73,11 @@ hf download Tinglok/FlatSounds --repo-type dataset --local-dir FlatSounds
 
 This gives `benchmark_warped_clips/` (542 FlatSounds-Physics videos) and `benchmark_clips_full/` (185 FlatSounds-Single videos).
 
-The videos keep their recorded sound: give your model only the video frames, and save the generated audio as separate files.
+Some videos keep their recorded sound and others have none: give your model only the video frames, and save the generated audio as separate files.
 
 The captions, hit times and expected changes are in [`benchmark/`](benchmark); [Data](docs/data.md) describes the format and shows [how to list every video with its caption](docs/data.md#listing-the-videos).
+
+The Hugging Face dataset also holds `mmaudio_phys_captions/`, the physics-aware captions we made for MMAudio-Phys in the paper: 254,994 clips of VGGSound, AudioCaps, The Greatest Hits and The Sound of Water (see [MMAudio-Phys Captions](docs/data.md#mmaudio-phys-captions)). They are not needed for evaluation.
 
 ## Generating Outputs
 
@@ -135,4 +138,4 @@ Tests per metric:
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The FlatSounds data (the videos, the annotations and metadata in [`benchmark/`](benchmark), and the example audio and metadata in [`examples/`](examples)) is released under [CC BY-NC 4.0](LICENSE-DATA): free for non-commercial use, with attribution.
+The code is released under the [MIT License](LICENSE). The FlatSounds data (the videos, the MMAudio-Phys captions, the annotations and metadata in [`benchmark/`](benchmark), and the example audio and metadata in [`examples/`](examples)) is released under [CC BY-NC 4.0](LICENSE-DATA): free for non-commercial use, with attribution.

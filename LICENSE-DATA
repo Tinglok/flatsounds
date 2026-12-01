@@ -1,9 +1,10 @@
 FlatSounds data
 Copyright (c) 2026 NVIDIA Corporation
 
-The FlatSounds data (the videos, the annotations and metadata in benchmark/, and the example audio and
-metadata in examples/) is licensed under the Creative Commons Attribution-NonCommercial 4.0 International
-Public License (CC BY-NC 4.0), reproduced below. The code is licensed under the MIT License (LICENSE).
+The FlatSounds data (the videos, the MMAudio-Phys captions, the annotations and metadata in
+benchmark/, and the example audio and metadata in examples/) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International Public License (CC BY-NC 4.0), reproduced below. The code is
+licensed under the MIT License (LICENSE).
 
 Attribution-NonCommercial 4.0 International
 
